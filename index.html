@@ -4,93 +4,189 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Proumi Partners｜IT・DXコンサルティング</title>
-<meta name="description" content="IT担当者がいない中小企業のDX推進を、エンジニア出身のPMが支援します。業務システム刷新、ベンダー選定、要件定義の相談から。">
+<meta name="description" content="IT担当者がいない中小企業のDX推進を、エンジニア出身のPMが支援します。">
 <style>
-:root{--ink:#1a2332;--muted:#5b6b82;--accent:#2563eb;--bg:#f7f9fc;--card:#fff;--line:#e2e8f0}
-*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;color:var(--ink);line-height:1.8;background:var(--bg)}
-header{background:linear-gradient(135deg,#0f2a52,#2563eb);color:#fff;padding:72px 20px 64px;text-align:center}
-header .brand{letter-spacing:.2em;font-size:13px;opacity:.85}
-header h1{font-size:clamp(26px,5vw,42px);line-height:1.4;margin:16px 0}
-header p{max-width:640px;margin:0 auto 28px;opacity:.92}
-.btn{display:inline-block;background:#fff;color:#1d4ed8;font-weight:700;padding:14px 36px;border-radius:999px;text-decoration:none}
-main{max-width:860px;margin:0 auto;padding:48px 20px 80px}
-section{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:36px 32px;margin-bottom:28px}
-h2{font-size:22px;margin:0 0 20px;padding-bottom:12px;border-bottom:3px solid var(--accent);display:inline-block}
-ul{padding-left:1.2em}li{margin-bottom:8px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
-.card{border:1px solid var(--line);border-radius:12px;padding:22px}
-.card h3{margin:0 0 10px;font-size:17px;color:#1d4ed8}
-ol.steps li{margin-bottom:12px}
-details{border-bottom:1px solid var(--line);padding:14px 0}
-summary{font-weight:700;cursor:pointer}
-.profile{display:flex;gap:24px;flex-wrap:wrap}
-.note{color:var(--muted);font-size:14px}
-footer{text-align:center;color:var(--muted);font-size:13px;padding:32px 20px}
-@media(max-width:600px){section{padding:26px 20px}}
+:root{--ink:#16233a;--muted:#5d6d86;--accent:#2563eb;--accent2:#0ea5e9;--bg:#f6f8fc;--line:#e3eaf4}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;color:var(--ink);line-height:1.75;background:var(--bg)}
+a{color:inherit}
+.topbar{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar-inner{max-width:1160px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.logo{font-weight:800;letter-spacing:.14em;font-size:15px}
+.logo span{color:var(--accent)}
+nav{display:flex;gap:26px;font-size:14px;color:var(--muted)}
+nav a{text-decoration:none}nav a:hover{color:var(--accent)}
+.cta-small{background:var(--accent);color:#fff!important;padding:9px 20px;border-radius:999px;font-weight:700}
+.hero{background:radial-gradient(900px 480px at 85% -10%,#7dd3fc55,transparent 60%),radial-gradient(700px 420px at 0% 110%,#2563eb33,transparent 55%),linear-gradient(135deg,#0b2148,#173f7d 55%,#2563eb);color:#fff;overflow:hidden}
+.hero-inner{max-width:1160px;margin:0 auto;padding:84px 24px 92px;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.eyebrow{letter-spacing:.24em;font-size:12px;opacity:.8;margin:0 0 18px}
+.hero h1{font-size:clamp(32px,4.6vw,54px);line-height:1.35;margin:0 0 22px;font-weight:800}
+.hero .lead{font-size:17px;opacity:.92;margin:0 0 34px;max-width:34em}
+.btn{display:inline-block;background:#fff;color:#1d4ed8;font-weight:800;padding:15px 38px;border-radius:999px;text-decoration:none;box-shadow:0 12px 28px rgba(2,20,60,.35)}
+.btn:hover{transform:translateY(-1px)}
+.hero .sub{font-size:13px;opacity:.8;margin-top:16px}
+.visual{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);border-radius:24px;padding:26px;box-shadow:0 30px 60px rgba(2,20,60,.35)}
+.visual svg{width:100%;height:auto;display:block}
+main{max-width:1160px;margin:0 auto;padding:72px 24px 40px}
+section{margin-bottom:76px}
+.kicker{color:var(--accent);font-weight:800;letter-spacing:.18em;font-size:12px;margin:0 0 8px}
+h2{font-size:clamp(24px,3vw,32px);margin:0 0 14px;line-height:1.45}
+.sec-lead{color:var(--muted);margin:0 0 34px;max-width:44em}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px;box-shadow:0 6px 20px rgba(22,35,58,.05)}
+.card .icon{width:48px;height:48px;border-radius:14px;background:linear-gradient(135deg,#dbeafe,#e0f2fe);display:flex;align-items:center;justify-content:center;font-size:24px;margin-bottom:16px}
+.card h3{margin:0 0 10px;font-size:18px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.pains{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.pain{background:#fff;border:1px solid var(--line);border-left:5px solid var(--accent2);border-radius:12px;padding:18px 22px;font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px}
+.step::before{counter-increment:step;content:counter(step,decimal-leading-zero);display:block;font-weight:800;color:var(--accent);font-size:26px;margin-bottom:10px}
+.step h3{margin:0 0 8px;font-size:16px}.step p{margin:0;color:var(--muted);font-size:14px}
+.profile{display:grid;grid-template-columns:280px 1fr;gap:36px;background:#fff;border:1px solid var(--line);border-radius:22px;padding:38px;align-items:center}
+.avatar{aspect-ratio:1;border-radius:20px;background:linear-gradient(150deg,#173f7d,#2563eb 60%,#0ea5e9);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px}
+.avatar .initial{font-size:64px;font-weight:800;line-height:1}
+.avatar .role{font-size:13px;letter-spacing:.14em;opacity:.85}
+.profile h3{margin:0 0 4px;font-size:22px}.profile .title{color:var(--accent);font-weight:700;margin:0 0 16px}
+.profile p{color:var(--muted);margin:0 0 12px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.tag{background:#eff6ff;color:#1d4ed8;border-radius:999px;padding:5px 14px;font-size:13px;font-weight:700}
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 24px;margin-bottom:12px}
+summary{font-weight:700;cursor:pointer}details p{color:var(--muted);margin:12px 0 4px}
+.contact{background:linear-gradient(135deg,#0b2148,#2563eb);color:#fff;border-radius:26px;padding:56px 40px;text-align:center}
+.contact h2{color:#fff}.contact p{opacity:.92;margin:0 auto 30px;max-width:36em}
+footer{border-top:1px solid var(--line);padding:34px 24px;text-align:center;color:var(--muted);font-size:13px}
+@media(max-width:900px){
+nav{display:none}
+.hero-inner{grid-template-columns:1fr;padding:60px 24px 68px;gap:40px}
+.grid,.steps{grid-template-columns:1fr}
+.grid2,.pains{grid-template-columns:1fr}
+.profile{grid-template-columns:1fr;padding:28px}
+.avatar{max-width:240px}
+main{padding:52px 20px 24px}
+section{margin-bottom:56px}
+}
 </style>
 </head>
 <body>
-<header>
-<div class="brand">PROUMI PARTNERS</div>
-<h1>IT担当者がいなくても、<br>DXは進められます。</h1>
-<p>業務システムの刷新、ベンダー選定、要件定義。「何から手をつければいいか分からない」段階から、現場と経営の両方を見て整理します。リモート中心で、日程は柔軟に調整します。</p>
-<a class="btn" href="#contact">無料相談を申し込む</a>
-</header>
-<main>
-<section>
-<h2>こんな悩みはありませんか</h2>
-<ul>
-<li>業務システムを入れ替えたいが、要件をどうまとめればいいか分からない</li>
-<li>ベンダーから見積もりが来たが、妥当かどうか判断できない</li>
-<li>Excelと手作業が限界だが、どこから自動化すべきか決められない</li>
-<li>IT担当者が兼任で、プロジェクトが止まったままになっている</li>
-<li>DXを進めたいが、現場がついてくる進め方が分からない</li>
-</ul>
-</section>
-<section>
-<h2>選ばれる理由</h2>
-<ul>
-<li><strong>エンジニア出身のPM</strong>：サーバーサイド／バックエンド開発からIT・DXプロジェクトマネージャーへ。技術と進行管理の両方を理解して話せます。</li>
-<li><strong>大企業向け案件の経験</strong>：金融系や製造業向けなど、要件が複雑で関係者の多いプロジェクトに関わってきました。</li>
-<li><strong>現場経験</strong>：建設現場の営業や店舗運営の経験があり、現場の負担感を踏まえた進め方を提案します。</li>
-<li><strong>中立な立場</strong>：特定ベンダーの製品を売る立場ではないため、御社にとって必要なものだけを切り分けて提案します。</li>
-</ul>
-</section>
-<section>
-<h2>サービス</h2>
-<div class="cards">
-<div class="card"><h3>スポット相談</h3><p>システム刷新の進め方、ベンダー見積もりの見方、ツール選定など、単発の相談に答えます。相談後にメモをお渡しします。</p></div>
-<div class="card"><h3>DX顧問・技術アドバイザリー</h3><p>月数回の定例と随時相談で、IT・DXの意思決定を支援します。要件整理、ベンダーとの打ち合わせ同席、見積もり・提案書のレビューを含みます。</p></div>
-<div class="card"><h3>PM支援</h3><p>進行中のプロジェクトに入り、課題整理、スケジュール管理、ベンダー調整を担います。</p></div>
+<div class="topbar">
+  <div class="topbar-inner">
+    <div class="logo">PROUMI <span>PARTNERS</span></div>
+    <nav>
+      <a href="#services">サービス</a>
+      <a href="#reasons">選ばれる理由</a>
+      <a href="#flow">進め方</a>
+      <a href="#profile">代表プロフィール</a>
+      <a href="#faq">よくある質問</a>
+      <a class="cta-small" href="#contact">無料相談</a>
+    </nav>
+  </div>
 </div>
-<p class="note">料金は内容を確認したうえで、着手前に見積もりを提示します。Webシステム開発、Webサイト制作、動画制作も内容により対応します。</p>
-</section>
-<section>
-<h2>進め方</h2>
-<ol class="steps">
-<li><strong>無料相談（オンライン30分）</strong>：現状と悩みを聞き、進め方の方向性をその場で切り分けます。無理な営業はしません。日程はご都合に合わせて調整します。</li>
-<li><strong>提案</strong>：やること、期間、金額を1枚にまとめて提示します。</li>
-<li><strong>着手</strong>：小さく始めて、効果を見ながら広げます。</li>
-<li><strong>振り返り</strong>：月次で成果と次の一手を確認します。</li>
-</ol>
-</section>
-<section>
-<h2>よくある質問</h2>
-<details><summary>ITの知識がほとんどなくても大丈夫ですか？</summary><p>大丈夫です。専門用語を使わず、経営判断に必要な形で整理してお伝えします。</p></details>
-<details><summary>対応時間と場所は？</summary><p>リモート中心で対応します。日中は業務でお忙しい方も多いため、日程はご都合に合わせて柔軟に調整します。重要な打ち合わせは調整のうえ参加します。</p></details>
-<details><summary>まだ何も決まっていない段階でも相談できますか？</summary><p>むしろその段階が一番効果的です。決めてから相談すると、戻れない選択が増えてしまいます。</p></details>
-<details><summary>フロントエンドの実装だけの依頼はできますか？</summary><p>得意領域はバックエンドとプロジェクト推進のため、内容によりお断りする場合があります。まずはご相談ください。</p></details>
-</section>
-<section>
-<h2>代表プロフィール</h2>
-<p><strong>海谷俊輔（かいや しゅんすけ）／ Proumi Partners 代表</strong></p>
-<p>2018年からIT・DX領域で、サーバーサイド／バックエンドエンジニア、IT・DXプロジェクトマネージャーとして活動。金融系・製造業向けなど大企業向け案件を経験。それ以前は建設現場の営業、店舗運営など現場側の仕事も経験しており、現場とITの両方の言葉で話せることが強みです。2026年7月にProumi Partnersを立ち上げ、中小企業のDX推進を支援しています。</p>
-</section>
-<section id="contact">
-<h2>無料相談のお申し込み</h2>
-<p>まずは30分のオンライン相談から。現状と悩みを聞き、進め方の方向性を切り分けます。</p>
-<p><a class="btn" style="background:#2563eb;color:#fff" href="https://docs.google.com/forms/d/e/1FAIpQLSdkLCRLAVb58H_69ogC2s_aznXPAyF09BvSPN8KneSzZwwWWA/viewform" target="_blank" rel="noopener">無料相談フォームを開く</a></p>
-</section>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div>
+      <p class="eyebrow">IT / DX CONSULTING</p>
+      <h1>IT担当者がいなくても、DXは進められます。</h1>
+      <p class="lead">システム刷新、ベンダー選定、要件定義。「何から手をつければいいか分からない」段階から、現場と経営の両方を見て整理します。</p>
+      <a class="btn" href="#contact">無料相談を申し込む</a>
+      <p class="sub">オンライン30分 ／ リモート中心 ／ 日程は柔軟に調整します</p>
+    </div>
+    <div class="visual" aria-hidden="true">
+      <svg viewBox="0 0 520 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="30" y="40" width="300" height="200" rx="18" fill="#ffffff" opacity="0.96"/>
+        <rect x="58" y="72" width="150" height="16" rx="8" fill="#2563eb"/>
+        <rect x="58" y="108" width="244" height="12" rx="6" fill="#cbd5e1"/>
+        <rect x="58" y="134" width="210" height="12" rx="6" fill="#cbd5e1"/>
+        <rect x="58" y="160" width="228" height="12" rx="6" fill="#e2e8f0"/>
+        <rect x="58" y="196" width="110" height="28" rx="14" fill="#0ea5e9"/>
+        <circle cx="410" cy="110" r="58" fill="#38bdf8" opacity="0.9"/>
+        <path d="M382 112l20 20 38-42" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="210" y="250" width="280" height="96" rx="18" fill="#0b2148" opacity="0.92"/>
+        <polyline points="240,318 292,292 336,304 392,268 452,278" stroke="#38bdf8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="452" cy="278" r="9" fill="#fff"/>
+        <rect x="240" y="268" width="90" height="12" rx="6" fill="#ffffff" opacity="0.75"/>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section>
+    <p class="kicker">PROBLEMS</p>
+    <h2>こんな悩みはありませんか</h2>
+    <p class="sec-lead">ITの専任担当がいない会社では、判断材料が揃わないまま話が進んでしまいがちです。</p>
+    <div class="pains">
+      <div class="pain">システムを入れ替えたいが、要件のまとめ方が分からない</div>
+      <div class="pain">ベンダーの見積もりが妥当かどうか判断できない</div>
+      <div class="pain">Excelと手作業が限界だが、自動化の順番が決められない</div>
+      <div class="pain">IT担当が兼任で、プロジェクトが止まったままになっている</div>
+    </div>
+  </section>
+
+  <section id="services">
+    <p class="kicker">SERVICES</p>
+    <h2>サービス</h2>
+    <p class="sec-lead">必要な分だけ、小さく始めることができます。料金は内容を確認したうえで、着手前に見積もりを提示します。</p>
+    <div class="grid">
+      <div class="card"><div class="icon">💬</div><h3>スポット相談</h3><p>システム刷新の進め方、見積もりの見方、ツール選定など、単発の相談に答えます。相談後にメモをお渡しします。</p></div>
+      <div class="card"><div class="icon">🧭</div><h3>DX顧問・技術アドバイザリー</h3><p>定例と随時相談でIT・DXの意思決定を支援。要件整理やベンダーとの打ち合わせ同席、提案書レビューを含みます。</p></div>
+      <div class="card"><div class="icon">🗂️</div><h3>PM支援</h3><p>進行中のプロジェクトに入り、課題整理、スケジュール管理、ベンダー調整を担います。</p></div>
+    </div>
+  </section>
+
+  <section id="reasons">
+    <p class="kicker">WHY US</p>
+    <h2>選ばれる理由</h2>
+    <div class="grid2">
+      <div class="card"><div class="icon">⚙️</div><h3>エンジニア出身のPM</h3><p>バックエンド開発からIT・DXプロジェクトマネージャーへ。技術と進行管理の両方を理解して話せます。</p></div>
+      <div class="card"><div class="icon">🏢</div><h3>大企業向け案件の経験</h3><p>金融系・製造業向けなど、要件が複雑で関係者の多いプロジェクトに関わってきました。</p></div>
+      <div class="card"><div class="icon">🛠️</div><h3>現場経験</h3><p>建設現場の営業や店舗運営の経験があり、現場の負担感を踏まえた進め方を提案します。</p></div>
+      <div class="card"><div class="icon">⚖️</div><h3>中立な立場</h3><p>特定ベンダーの製品を売る立場ではないため、必要なものだけを切り分けて提案します。</p></div>
+    </div>
+  </section>
+
+  <section id="flow">
+    <p class="kicker">FLOW</p>
+    <h2>進め方</h2>
+    <div class="steps">
+      <div class="step"><h3>無料相談</h3><p>オンライン30分。現状を聞き、進め方の方向性を切り分けます。</p></div>
+      <div class="step"><h3>提案</h3><p>やること、期間、金額を1枚にまとめて提示します。</p></div>
+      <div class="step"><h3>着手</h3><p>小さく始めて、効果を見ながら広げます。</p></div>
+      <div class="step"><h3>振り返り</h3><p>月次で成果と次の一手を確認します。</p></div>
+    </div>
+  </section>
+
+  <section id="profile">
+    <p class="kicker">PROFILE</p>
+    <h2>代表プロフィール</h2>
+    <div class="profile">
+      <div class="avatar"><div class="initial">S.K</div><div class="role">REPRESENTATIVE</div></div>
+      <div>
+        <h3>海谷俊輔</h3>
+        <p class="title">Proumi Partners 代表</p>
+        <p>2018年からIT・DX領域で、バックエンドエンジニア、IT・DXプロジェクトマネージャーとして活動。大企業向け案件を経験し、現場側の仕事も経験してきました。</p>
+        <p>2026年7月にProumi Partnersを立ち上げ、中小企業のDX推進を支援しています。</p>
+        <div class="tags"><span class="tag">DX推進</span><span class="tag">PM支援</span><span class="tag">バックエンド開発</span><span class="tag">業務改善</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <p class="kicker">FAQ</p>
+    <h2>よくある質問</h2>
+    <details><summary>ITの知識がほとんどなくても大丈夫ですか？</summary><p>大丈夫です。専門用語を使わず、経営判断に必要な形で整理してお伝えします。</p></details>
+    <details><summary>対応時間と場所は？</summary><p>リモート中心で対応します。日中は業務でお忙しい方も多いため、日程はご都合に合わせて柔軟に調整します。</p></details>
+    <details><summary>まだ何も決まっていない段階でも相談できますか？</summary><p>むしろその段階が一番効果的です。決めてから相談すると、戻れない選択が増えてしまいます。</p></details>
+    <details><summary>フロントエンドの実装だけの依頼はできますか？</summary><p>得意領域はバックエンドとプロジェクト推進のため、内容によりお断りする場合があります。まずはご相談ください。</p></details>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>まずは無料相談から</h2>
+    <p>オンライン30分で、現状と悩みを聞き、進め方の方向性を切り分けます。無理な営業はしません。</p>
+    <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdkLCRLAVb58H_69ogC2s_aznXPAyF09BvSPN8KneSzZwwWWA/viewform" target="_blank" rel="noopener">無料相談フォームを開く</a>
+  </section>
 </main>
 <footer>© 2026 Proumi Partners</footer>
 </body>
